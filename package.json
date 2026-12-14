@@ -54,7 +54,7 @@
     "fflate": "^0.8.2"
   },
   "devDependencies": {
-    "@happy-dom/global-registrator": "^20.0.0",
+    "@happy-dom/global-registrator": "^21.0.4",
     "tsup": "^8.5.0",
     "typescript": "^5.9.3"
   },
@@ -65,5 +65,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/eolymp/widget.git"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
   }
 }
